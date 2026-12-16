@@ -1,10 +1,21 @@
-<h1 align="center">Hola, Soy Lenin_Code 😁</h1>
-<h3 align="center">Me gusta Programar</h3>
+<h1 align="center">Hola, soy Lenin Caiza</h1>
+<h3 align="center">Estudiante de Ingeniería de Sistemas en la PUCE · Quito, Ecuador</h3>
 
-<h3 align="left">Connect with me:</h3>
+Me interesan las bases de datos y el desarrollo de software. En la universidad he trabajado con Oracle, PostgreSQL y MySQL, y Oracle es con la que más he practicado. Ahora busco una pasantía en bases de datos o desarrollo.
+
+Proyecto destacado: [planeta-fitness-oracle](https://github.com/lenincaizavfc-ux/planeta-fitness-oracle), el sistema de un gimnasio que hicimos en grupo para Base de Datos II. Usa Oracle con paquetes PL/SQL, database links entre tres bases, réplica y un data warehouse, más una API en Node.js y un frontend en Angular.
+
+LinkedIn: [lenin-caiza](https://www.linkedin.com/in/lenin-caiza-940267422/)
+
+<h3 align="left">Lenguajes y herramientas</h3>
 <p align="left">
-<a href="https://instagram.com/ghos_t3z" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ghos_t3z" height="30" width="40" /></a>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
